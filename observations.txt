@@ -1,0 +1,11 @@
+In this assignment, I explored the Wine Quality dataset by applying 
+preprocessing and feature engineering techniques. I found that the 
+dataset did not have missing values or duplicates, but it contained 
+several outliers, which were removed using the IQR method. This 
+significantly reduced the size of the dataset. I also noticed that 
+all features were numerical, so no encoding was required. After scaling 
+the data, I created a new feature (alcohol to acidity ratio) and used 
+binning to categorize wine quality. From the correlation analysis, I 
+observed that alcohol has a strong impact on wine quality. Overall, 
+this process helped me understand the importance of data preparation 
+before applying machine learning models.
